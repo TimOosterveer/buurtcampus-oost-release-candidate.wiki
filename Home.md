@@ -1,11 +1,11 @@
 # Plantswap | Release Candidate
 
-[🔎 | Analyseren]()
+[🔎 | Analyseren](https://github.com/TimOosterveer/buurtcampus-oost-release-candidate/wiki/Analyseren)
 
-[✏ | Ontwerpen]()
+[✏ | Ontwerpen](https://github.com/TimOosterveer/buurtcampus-oost-release-candidate/wiki/Ontwerpen)
 
-[🛠 | Bouwen]()
+[🛠 | Bouwen](https://github.com/TimOosterveer/buurtcampus-oost-release-candidate/wiki/Bouwen)
 
-[📥 | Integreren]()
+[📥 | Integreren](https://github.com/TimOosterveer/buurtcampus-oost-release-candidate/wiki/Integreren)
 
-[🧩 | Testen]()
+[🧩 | Testen](https://github.com/TimOosterveer/buurtcampus-oost-release-candidate/wiki/Testen)
